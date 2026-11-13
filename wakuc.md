@@ -246,4 +246,5 @@ their service or requested operation is unavailable.
 - [Installation and sign-in startup](https://github.com/JanDeDobbeleer/waku/blob/main/docs/install.md)
 - [Shell author notes](https://github.com/JanDeDobbeleer/waku/blob/main/docs/shells.md)
 - [waku flags and building](https://github.com/JanDeDobbeleer/waku/blob/main/docs/building.md)
+- [wakukeys hotkey guide](wakukeys)
 - [Application overview](https://github.com/JanDeDobbeleer/waku/blob/main/src/app/README.md)
