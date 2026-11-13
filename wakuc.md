@@ -60,7 +60,9 @@ wakuc startup disable
 ```
 
 `enable` registers a per-user Scheduled Task to start waku at sign-in. It also registers a task
-for `wakukeys` when the selected config home contains `keys.conf` and `wakukeys.exe` is on PATH.
+for `wakukeys` when `keys.conf` exists in the explicitly selected config home or, if none is
+specified, in `%USERPROFILE%\.config\waku`, and `wakukeys.exe` is on PATH. The keys-file check
+does not use `WAKU_CONFIG_HOME`; pass `--config-home` when your keys file is elsewhere.
 `waku.exe` must be on your user PATH. Run `enable` again to replace the tasks. `status` shows their
 state and executable paths; `disable` removes them.
 
