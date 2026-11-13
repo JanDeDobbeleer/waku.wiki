@@ -1,6 +1,6 @@
 # waku startup reference
 
-`waku` runs the Windows shell. After [installation](https://github.com/JanDeDobbeleer/waku/blob/main/docs/install.md),
+`waku` runs the Windows shell. After [installation](Installation),
 start it from the Start menu or run `waku` in a terminal. Use [wakuc](wakuc) to control the
 running instance.
 
@@ -64,7 +64,7 @@ The selected folder must contain `shell.qml`. Capture diagnostics with
 
 ## Related documentation
 
-- [Installation, updates and troubleshooting](https://github.com/JanDeDobbeleer/waku/blob/main/docs/install.md)
+- [Installation, updates and troubleshooting](Installation)
 - [Shell author notes](https://github.com/JanDeDobbeleer/waku/blob/main/docs/shells.md)
 - [wakuc command reference](wakuc)
 - [wakukeys hotkey guide](wakukeys)

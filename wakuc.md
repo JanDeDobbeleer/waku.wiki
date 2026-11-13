@@ -2,7 +2,7 @@
 
 `wakuc` is the command-line client for waku. Use it to control a running bar, manage startup,
 and create a starter configuration. Run the examples in PowerShell after
-[installing waku](https://github.com/JanDeDobbeleer/waku/blob/main/docs/install.md).
+[installing waku](Installation).
 
 This reference describes the current development version. Your installed release may have different
 commands or options. Run `wakuc --help` for the help included with your version.
@@ -76,7 +76,7 @@ wakuc --config-home 'C:\Users\Example\my shell' startup enable --no-app-bar --ke
 
 An explicit `--config-home` is also passed to the keys task. Without it, waku resolves its config
 home when it starts. See
-[Run at sign-in](https://github.com/JanDeDobbeleer/waku/blob/main/docs/install.md#run-at-sign-in)
+[Run at sign-in](Installation#run-at-sign-in)
 for details.
 
 ## Wallpaper
@@ -245,7 +245,7 @@ their service or requested operation is unavailable.
 
 ## Related documentation
 
-- [Installation and sign-in startup](https://github.com/JanDeDobbeleer/waku/blob/main/docs/install.md)
+- [Installation and sign-in startup](Installation)
 - [Shell author notes](https://github.com/JanDeDobbeleer/waku/blob/main/docs/shells.md)
 - [waku flags and building](https://github.com/JanDeDobbeleer/waku/blob/main/docs/building.md)
 - [wakukeys hotkey guide](wakukeys)
