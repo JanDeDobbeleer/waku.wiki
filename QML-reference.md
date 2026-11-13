@@ -15,6 +15,11 @@ their complete property metadata. The current development version can differ fro
 Widget and service names can overlap. Use `import waku.services as S` and refer to a service as
 `S.Name` when also importing `waku.widgets`.
 
+The built-in widgets include `ActiveLayout`, `Battery`, `Bluetooth`, `Calendar`, `Clock`,
+`ControlCenter`, `Cpu`, `GitHub`, `Media`, `Memory`, `Notifications`, `Taskbar`, `Tray`,
+`Volume`, `WallpaperGallery`, `Wallpapers`, `Wifi` and `Workspaces`. Their QML files in the
+deployed `modules\waku\widgets` folder show their properties and usage examples.
+
 ## Common types
 
 - `ShellRoot`: root of a shell; holds panels and other objects.
